@@ -134,3 +134,5 @@ value: usize = 0x00000003
 ```
 
 As you can see, all that evidence points to the decimal value 3 being passed to the `calculate` function, which it subtracted to 10, and caused an interger overflow. We figured it out without using a single `console.log`!
+
+Feel free to reproduce the crash and play with it yourself: https://github.com/xtuc/demo-node-wasm-coredump.
