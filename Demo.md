@@ -1,4 +1,4 @@
-This document goes through running my broken code in production and using `wasmgdb` to analyze it, and hopefully fix it.
+This document goes through running my broken code in production and using `wasmgdb` to analyze a crash, and hopefully fix it.
 
 My Rust code:
 ```rust
