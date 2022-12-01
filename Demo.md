@@ -133,4 +133,4 @@ wasmgdb> info locals
 value: usize = 0x00000003
 ```
 
-As you can see, the program passed the decimal value is 3 to the `calculate` function which it subtracted to 10 and caused the interger overflow. We figured it out without using a single `console.log`!
+As you can see, all that evidence points to the decimal value 3 being passed to the `calculate` function, which it subtracted to 10, and caused an interger overflow. We figured it out without using a single `console.log`!
