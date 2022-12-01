@@ -78,7 +78,7 @@ wasmgdb> bt
 #0      000264 as _start.command_export at <no location>
 ```
 
-Let's take one frame and explain what we see: 
+Each line represents a frame on the program's stack, let's take one frame and explain what we see: 
 ```
 #3      000015 as lang_start<()> (main=0x01000000, argc=0x00000000, argv=0x00000000, sigpipe=0x00620000) at /rustc/b833ad56f46a0bbe0e8729512812a161e7dae28a/library/std/src/rt.rs
  ^         ^         ^            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
